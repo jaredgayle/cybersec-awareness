@@ -1,0 +1,380 @@
+
+
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    color: rgb(235, 225, 205);
+    background-color: rgb(20, 16, 11);
+    background-image:
+        linear-gradient(145deg, transparent 49.8%, #be91412e 50%, transparent 50.2%),
+        linear-gradient(25deg, transparent 49.8%, #be91411f 50%, transparent 50.2%);
+    background-attachment: fixed;
+}
+
+.hero-banner {
+    width: 95%;
+    height: 390px;
+    margin: 25px auto;
+    overflow: hidden;
+
+    border: 1px solid rgb(105, 82, 54);
+    border-radius: 15px;
+
+    background-color: rgb(43, 32, 23);
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.3);
+}
+
+.hero-banner img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    border-radius: 14px;
+}
+
+@media screen and (max-width: 768px) {
+    .hero-banner {
+        width: 92%;
+        height: 220px;
+    }
+}
+
+header {
+    text-align: center;
+    padding: 35px 20px;
+    background-color: rgba(30, 24, 17, 0.9);
+    border-bottom: 1px solid rgb(95, 70, 35);
+}
+
+header h1 {
+    color: rgb(245, 205, 125);
+    font-size: 30px;
+    letter-spacing: 3px;
+}
+
+header p {
+    color: rgb(190, 170, 135);
+    letter-spacing: 2px;
+}
+
+nav {
+    text-align: center;
+    padding: 20px;
+    background-color: rgb(35, 28, 19);
+    border-bottom: 1px solid rgb(100, 75, 40);
+}
+
+nav a {
+    display: inline-block;
+    color: rgb(230, 195, 125);
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: bold;
+    margin: 8px 15px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: rgb(255, 225, 165);
+}
+
+.home-page {
+    background-color: rgb(20, 16, 11);
+}
+
+.home-page header h1 {
+    color: rgb(245, 205, 125);
+}
+
+.home {
+    text-align: center;
+    padding: 90px 25px;
+    background-color: #2d2317d9;
+    border-bottom: 1px solid #695028;
+}
+
+.home h2 {
+    color: #f5c364;
+    font-size: 38px;
+    letter-spacing: 2px;
+}
+
+.home p {
+    max-width: 750px;
+    margin: 20px auto;
+    line-height: 1.8;
+    color: #cdbea5;
+}
+
+.button {
+    display: inline-block;
+    background-color: #c3872d;
+    color: #19130c;
+    padding: 13px 28px;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 5px;
+    margin-top: 20px;
+}
+
+.button:hover {
+    background-color: #ebbe69;
+}
+
+.topics {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    padding: 35px;
+}
+
+.topic-card {
+    flex: 1;
+    min-width: 220px;
+    padding: 30px;
+    background-color: rgba(43, 34, 24, 0.95);
+    border: 1px solid rgb(100, 75, 40);
+    border-radius: 10px;
+}
+
+.topic-card h2 {
+    color: rgb(235, 190, 105);
+}
+
+.topic-card p {
+    color: rgb(205, 190, 165);
+    line-height: 1.7;
+}
+
+.topic-card a {
+    display: inline-block;
+    padding: 10px 18px;
+    background-color: rgb(190, 130, 40);
+    color: rgb(25, 19, 12);
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.yellow,
+.green,
+.purple {
+    background-color: rgba(43, 34, 24, 0.95);
+}
+
+.about {
+    text-align: center;
+    padding: 35px;
+    margin: 25px;
+    background-color: rgba(43, 34, 24, 0.95);
+    border: 1px solid rgb(100, 75, 40);
+    border-radius: 10px;
+    line-height: 1.8;
+}
+
+.about h2 {
+    color: rgb(235, 190, 105);
+}
+
+.phishing-page,
+.scams-page,
+.social-page {
+    background-color: rgb(20, 16, 11);
+}
+
+.phishing-page header,
+.scams-page header,
+.social-page header {
+    background-color: rgba(30, 24, 17, 0.95);
+}
+
+.phishing-home,
+.scams-home,
+.social-home {
+    text-align: center;
+    padding: 70px 25px;
+    background-color: rgba(45, 35, 23, 0.9);
+    border-bottom: 1px solid rgb(105, 80, 40);
+}
+
+.phishing-home h2,
+.scams-home h2,
+.social-home h2 {
+    color: rgb(245, 195, 100);
+    font-size: 32px;
+}
+
+.phishing-home p,
+.scams-home p,
+.social-home p {
+    max-width: 750px;
+    margin: auto;
+    line-height: 1.8;
+    color: rgb(205, 190, 165);
+}
+
+.phishing-content,
+.scams-content,
+.social-content {
+    background-color: rgba(38, 30, 21, 0.96);
+    padding: 35px;
+    margin: 25px;
+    border: 1px solid rgb(105, 80, 45);
+    border-left: 5px solid rgb(195, 145, 65);
+    border-radius: 8px;
+    line-height: 1.8;
+}
+
+.phishing-content h2,
+.scams-content h2,
+.social-content h2 {
+    color: rgb(240, 190, 100);
+}
+
+.phishing-content p,
+.scams-content p,
+.social-content p,
+.phishing-content li,
+.scams-content li,
+.social-content li {
+    color: rgb(215, 200, 175);
+}
+
+.scam-card,
+.social-card {
+    background-color: rgb(48, 37, 25);
+    padding: 20px;
+    margin: 15px 0;
+    border: 1px solid rgb(100, 75, 40);
+    border-radius: 8px;
+}
+
+.scam-card h3,
+.social-card h3 {
+    color: rgb(240, 190, 100);
+}
+
+.phishing-message,
+.scams-message,
+.social-message {
+    background-color: rgb(65, 47, 25);
+    text-align: center;
+    padding: 30px;
+    margin: 25px;
+    border: 1px solid rgb(155, 110, 45);
+    border-radius: 8px;
+}
+
+.phishing-message h2,
+.scams-message h2,
+.social-message h2 {
+    color: rgb(245, 200, 115);
+}
+
+footer {
+    text-align: center;
+    padding: 25px;
+    background-color: rgb(27, 21, 15);
+    color: rgb(165, 145, 115);
+    border-top: 1px solid rgb(90, 65, 35);
+    letter-spacing: 2px;
+    font-size: 12px;
+}
+
+a {
+    transition: 0.3s;
+}
+
+.team{
+flex: 1;
+    min-width: 220px;
+    padding: 30px;
+    background-color: rgba(43, 34, 24, 0.95);
+    border: 1px solid rgb(100, 75, 40);
+    border-radius: 10px;
+    color: rgb(240, 190, 100);
+
+}
+
+.topic-card,
+.team {
+    display: flex;
+    flex-direction: column;
+    box-sizing: border-box;
+}
+
+.topic-card a {
+    margin-top: auto;
+    align-self: flex-start;
+}
+
+.team a {
+    margin-top: auto;
+    align-self: flex-start;
+}
+
+.topic-card a,
+.team a,
+.button {
+    transition: 0.3s;
+}
+
+.topic-card a:hover,
+.team a:hover,
+.button:hover {
+    background-color: rgb(245, 205, 125);
+    transform: translateY(-3px);
+    box-shadow: 0 4px 10px rgba(195, 135, 45, 0.3);
+}
+
+@media (max-width: 650px) {
+
+    nav a {
+        margin: 8px;
+        font-size: 13px;
+    }
+
+    .topics {
+        flex-direction: column;
+        padding: 20px;
+        gap: 15px;
+    }
+
+    .topic-card,
+    .team {
+        width: 100%;
+        min-width: 0;
+        padding: 25px;
+    }
+
+    header h1 {
+        font-size: 23px;
+    }
+
+    .home h2 {
+        font-size: 28px;
+    }
+
+    .home {
+        padding: 60px 20px;
+    }
+
+    .phishing-content,
+    .scams-content,
+    .social-content {
+        margin: 15px;
+        padding: 22px;
+    }
+
+    .about {
+        margin: 15px;
+        padding: 22px;
+    }
+
+    .button {
+        padding: 12px 20px;
+    }
+
+}
+
